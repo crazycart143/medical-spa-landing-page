@@ -1,0 +1,37 @@
+import type { Metadata } from "next";
+import { Playfair_Display, Lato } from "next/font/google";
+import "./globals.css";
+
+const playfair = Playfair_Display({
+  subsets: ["latin"],
+  variable: "--font-playfair",
+  display: "swap",
+});
+
+const lato = Lato({
+  weight: ["300", "400", "700"],
+  subsets: ["latin"],
+  variable: "--font-lato",
+  display: "swap",
+});
+
+export const metadata: Metadata = {
+  title: "Vera Medical Spa | Aesthetic & Wellness",
+  description: "Premier aesthetic and wellness treatments. Experience the best in laser, injectables, and skin rejuvenation in a luxury setting.",
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en" className="scroll-smooth">
+      <body
+        className={`${playfair.variable} ${lato.variable} antialiased`}
+      >
+        {children}
+      </body>
+    </html>
+  );
+}

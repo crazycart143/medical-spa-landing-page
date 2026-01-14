@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+:root {
+  /* Medical Spa Palette */
+  /* Primary: Gold/Luxury */
+  --primary: #C5A059;
+  --primary-foreground: #1c1917;
+
+  /* Secondary: Deep Teal/Medical */
+  --secondary: #134e4a;
+  /* teal-900 */
+  --secondary-foreground: #FFFFFF;
+
+  /* Accent: Soft Sand/Skin */
+  --accent: #f5f5f4;
+  /* stone-100 */
+  --accent-foreground: #1c1917;
+
+  /* Backgrounds */
+  --background: #ffffff;
+  --foreground: #1c1917;
+  /* stone-900 */
+
+  --muted: #f5f5f4;
+  --muted-foreground: #78716c;
+
+  --card: #ffffff;
+  --card-foreground: #1c1917;
+
+  --border: #e7e5e4;
+  --input: #e7e5e4;
+  --ring: #C5A059;
+
+  --radius: 0.5rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 2px);
+
+  --font-playfair: var(--font-playfair);
+  --font-lato: var(--font-lato);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-lato), sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-playfair), serif;
+}
